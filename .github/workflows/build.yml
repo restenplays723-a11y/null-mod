@@ -23,13 +23,10 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build with Gradle
-        # Uses the Gradle wrapper if present; otherwise the Gradle 8.7 installed by setup-gradle.
-        run: |
-          if [ -f ./gradlew ]; then
-            ./gradlew build --stacktrace
-          else
-            gradle build --stacktrace
-          fi
+        # The repo's gradlew/gradle-wrapper.jar are not a verified wrapper (the jar
+        # came from an unreliable URL), so CI uses the Gradle 8.7 installed by
+        # setup-gradle. Once you regenerate a real wrapper, switch to ./gradlew build.
+        run: gradle build --stacktrace
 
       - name: Upload jar
         uses: actions/upload-artifact@v4
