@@ -1,0 +1,7 @@
+{
+  "parent": "item/spawn_egg",
+  "textures": {
+    "0": "nullmod:item/null_spawn_egg",
+    "1": "nullmod:item/null_spawn_egg"
+  }
+}

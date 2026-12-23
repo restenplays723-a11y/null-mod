@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "active=false": { "model": "nullmod:block/null_forge" },
+    "active=true": { "model": "nullmod:block/null_forge_active" }
+  }
+}

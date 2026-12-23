@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "nullmod",
+  "version": "${version}",
+  "name": "Null Mod",
+  "description": "Control the Null - Totem-bound hive-mind entities and Null Forge integration for Unstable SMP-inspired gameplay",
+  "authors": ["SWIFT"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/nullmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.swift.nullmod.NullMod"
+    ],
+    "client": [
+      "com.swift.nullmod.client.NullModClient"
+    ]
+  },
+  "mixins": [
+    "nullmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "carpet": "*"
+  },
+  "suggests": {
+    "carpet": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": [
+        "modmenu::<nullmod:textures/item/totem_of_null.png>"
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "item.nullmod.totem_of_null": "Totem of Null",
+  "item.nullmod.null_spawn_egg": "Null Spawn Egg",
+  "block.nullmod.null_forge": "Null Forge",
+  "entity.nullmod.null_drone": "Null Drone",
+  "entity.nullmod.null_enforcer": "Null Enforcer",
+  "entity.nullmod.null_commander": "Null Commander",
+  "entity.nullmod.null_totem_bearer": "Null Totem Bearer",
+  "command.nullmod.null.summon": "Summon null entities",
+  "command.nullmod.null.bind": "Bind Totem of Null to player",
+  "command.nullmod.null.order": "Issue hive-mind orders to nulls",
+  "command.nullmod.null.totem": "Manage Totem of Null items",
+  "command.nullmod.null.stasis": "Put entity in null stasis",
+  "command.nullmod.null.release": "Release controlled nulls",
+  "command.nullmod.null.list": "List controlled null entities",
+  "command.nullmod.null.forge": "Null Forge operations",
+  "command.nullmod.null.purge": "Purge all null entities",
+  "command.nullmod.null.settings": "Null Mod settings",
+  "carpet.rule.nullmod.nullSpawnCap": "Maximum null entities spawned per command",
+  "carpet.rule.nullmod.nullStasisDamage": "Whether stasis deals damage over time",
+  "carpet.rule.nullmod.nullTotemDurability": "Durability of Totem of Null items",
+  "carpet.rule.nullmod.nullDebug": "Enable null mod debug output"
+}
